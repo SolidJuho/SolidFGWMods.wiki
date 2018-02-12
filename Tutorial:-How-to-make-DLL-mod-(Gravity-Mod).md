@@ -38,5 +38,7 @@ Here is the code
 
 After that you press Compile. Then file -> Save module -> Ok
 
-#### Welldone! 
+Launch game and make sure everything is working correctly.
+
+### Welldone! 
 You have now added Gravity mod for your game! Now you can either keep rolling with .dll mods or go next part and learn how to add custom textures/models/sound effects at next chapter.
