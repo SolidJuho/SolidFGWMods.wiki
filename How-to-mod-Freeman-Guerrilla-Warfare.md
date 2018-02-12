@@ -2,16 +2,15 @@ I wanna first note that modding is **NOT SUPPORTED**, so you are going to risk a
 There is 4 steps to getting into modding FGW. (This tutorial is for Windows versio of the game.)
 ## 1. Gather softwares.
 I am using 5 diffrent softwares for making mods for this game:
-* Notepad++
-* dnSPY
-* ILSpy
+* Notepad++ [[Downloads]](https://notepad-plus-plus.org/download/v7.5.4.html)
+* dnSPY [[Downloads]](https://github.com/0xd4d/dnSpy/releases)
+* ILSpy [[Downloads]](https://github.com/icsharpcode/ILSpy#ilspy-------)
 
 Following softwares are not required for .dll modding.
 
 * DevXUnityUnpacker
 * Unity Asset Bundle Extractor
 
-*Note to myself, add links*
 
 Most importantly: **LEGIT COPY OF FREEMAN GUERRILLA WARFARE**
 
