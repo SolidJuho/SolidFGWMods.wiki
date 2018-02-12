@@ -41,4 +41,18 @@ After that you press Compile. Then file -> Save module -> Ok
 Launch game and make sure everything is working correctly.
 
 ### Welldone! 
-You have now added Gravity mod for your game! Now you can either keep rolling with .dll mods or go next part and learn how to add custom textures/models/sound effects at next chapter.
+You have now added Gravity mod for your game! Now you can either keep rolling with .dll mods or go next part and learn how to add custom textures/models/sound effects at next chapter. Or keep reading and learn how to create fields for custom values.
+
+# Fields
+Biggest difrence when modding game with dnSpy is that you cant just add "public bool IsRich;" for new values.
+You need to right click green folders to create new field where you can type new values.
+1. Right click -> new Field
+2. Type name and press Ok.
+
+![](https://i.gyazo.com/0a3be8956d8c6abcfe856b620d59396c.png)
+
+3. By default fields are ints, so you need to Edit Class
+
+![](https://i.gyazo.com/84f78f3e5eaad513efaa59363cfe4d48.png)
+
+4. After you have compiled, its ready to be used.
