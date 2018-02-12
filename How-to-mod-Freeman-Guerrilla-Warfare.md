@@ -30,8 +30,13 @@ Start your Notepad++ and press Ctrl+f, and choose Search from files.
 Now you are ready to use your library while making mods.
 ## 3. Modding CSharp files.
 Launch your dnSpy software.
+Open file Assembly-Csharp.dll. If you didn't make backup while making library, **MAKE IT NOW!**
+You are now ready for modding, If you still haven't understand how does modding work, i have tutorials on next page.
 
+#### Also
+My most optimal modding setup. It has everything required, dnSpy, Notepad ++ and easy shortcut for making sure its working correctly.
+![](https://i.gyazo.com/e35e4b98f4f0ec941a9c317bb1b5252d.png)
 
 ## 4. Modding Assets
 *SoonTM*
-
+*Tutorial -> Making custom flags -Idea*
