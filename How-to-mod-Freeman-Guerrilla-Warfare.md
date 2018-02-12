@@ -1,6 +1,7 @@
-There is 4 steps to getting into modding FGW.
+There is 4 steps to getting into modding FGW. (This tutorial is for Windows versio of the game.)
 ## 1. Gather softwares.
-I am using 4 diffrent softwares for making mods for this game:
+I am using 5 diffrent softwares for making mods for this game:
+* Notepad++
 * dnSPY
 * ILSpy
 * DevXUnityUnpacker
@@ -17,3 +18,17 @@ Start ILSpy and remove any files there can be by default. Like image under.
 2. Create backup of Assembly-csharp.dll for easier usage in future. 
 3. Open file Assembly-CSharp.dll 
 ![](https://i.gyazo.com/86b1fe9208480463375aaad8c9e79c33.png)
+
+Then you press File -> Save Code... and save it in folder example at desktop. Then you should have whole library of almost all scripts.
+
+Start your Notepad++ and press Ctrl+f, and choose Search from files. 
+![](https://i.gyazo.com/71c5b12f53876ee18da3610b5e0d2695.png)
+
+Now you are ready to use your library while making mods.
+## 3. Modding CSharp files.
+Launch your dnSpy software.
+
+
+## 4. Modding Assets
+*SoonTM*
+
