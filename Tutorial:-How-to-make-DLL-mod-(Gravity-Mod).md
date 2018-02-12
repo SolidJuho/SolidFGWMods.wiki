@@ -17,8 +17,8 @@ Now you have to add C# code so here is how i have made gravity mod.
 Here is the code
 `	
 	
-        if (Input.GetKeyDown("c"))
-        {
+    if (Input.GetKeyDown("c"))
+    {
 
         Physics.gravity = new Vector3(0f, -5f, 0f);
 	}
