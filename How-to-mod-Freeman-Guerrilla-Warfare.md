@@ -34,7 +34,7 @@ Launch your dnSpy software.
 Open file Assembly-Csharp.dll. If you didn't make backup while making library, **MAKE IT NOW!**
 
 You are now ready for modding, If you still haven't understand how does modding work, i have tutorials on next page.
-
+Click [HERE](https://github.com/SolidJuho/SolidFGWMods/wiki/Tutorial:-How-to-make-DLL-mod-(Gravity-Mod)) to move tutorial
 #### Also
 My most optimal modding setup. It has everything required, dnSpy, Notepad ++ and easy shortcut for making sure its working correctly.
 ![](https://i.gyazo.com/e35e4b98f4f0ec941a9c317bb1b5252d.png)
