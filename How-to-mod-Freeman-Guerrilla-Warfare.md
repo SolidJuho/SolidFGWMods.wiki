@@ -5,6 +5,9 @@ I am using 5 diffrent softwares for making mods for this game:
 * Notepad++
 * dnSPY
 * ILSpy
+
+Following softwares are not required for .dll modding.
+
 * DevXUnityUnpacker
 * Unity Asset Bundle Extractor
 
