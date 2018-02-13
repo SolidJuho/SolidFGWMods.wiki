@@ -4,7 +4,7 @@ There is 4 steps to getting into modding FGW. (This tutorial is for Windows vers
 I am using 5 diffrent softwares for making mods for this game:
 * Notepad++ [[Downloads]](https://notepad-plus-plus.org/download/v7.5.4.html)
 * dnSPY [[Downloads]](https://github.com/0xd4d/dnSpy/releases)
-* ILSpy [[Downloads]](https://github.com/icsharpcode/ILSpy#ilspy-------)
+* ILSpy [[Downloads]](https://github.com/icsharpcode/ILSpy/releases/tag/v3.0.1)
 
 Following softwares are not required for .dll modding.
 
