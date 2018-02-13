@@ -41,6 +41,18 @@ Click [HERE](https://github.com/SolidJuho/SolidFGWMods/wiki/Tutorial:-How-to-mak
 My most optimal modding setup. It has everything required, dnSpy, Notepad ++ and easy shortcut for making sure its working correctly.
 ![](https://i.gyazo.com/e35e4b98f4f0ec941a9c317bb1b5252d.png)
 
-## 4. Modding Assets
-*SoonTM*
-*Tutorial -> Making custom flags -Idea*
+## 4. Modding Assets/How to get custom flags
+**DevX part is optional, but it allows you to visually preview what kind of texture it is.** 
+Open up DevX program and place there resources.assets or sharedassets1.assets
+Find file you want to replace. (Flags are numbered, example 12 is one flag. **NOTE:** One of those had flags available for players, second one of those assets contained other factions/misc flags only, make sure you have opened right one.)
+
+Open Unity Asset Exporter
+Open resources.assets or sharedassets1.assets.
+Find file name that you found with devx unless you already know what you are looking for. (View -> Search by name, It is very concern you type name there fully and right. You can also use * if you dont know end of the file name)
+Select it and plugins
+Export to PNG and modify the flag
+Open plugins menu again and select "Edit"
+Select lowest option "Load" and select your modified flag. 
+Save it from *File -> Save*
+Launch your game and have your *bread* flag waiting for selection!
+![](https://cdn.discordapp.com/attachments/412614095913877506/412720730262863873/14BREAD.png)
