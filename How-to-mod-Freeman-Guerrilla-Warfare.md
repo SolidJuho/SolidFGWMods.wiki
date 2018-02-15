@@ -42,7 +42,7 @@ My most optimal modding setup. It has everything required, dnSpy, Notepad ++ and
 ![](https://i.gyazo.com/e35e4b98f4f0ec941a9c317bb1b5252d.png)
 
 ## 4. Modding Assets/How to get custom flags
-####**DevX part is optional, but it allows you to visually preview what kind of texture it is.** 
+**DevX part is optional, but it allows you to visually preview what kind of texture it is.** 
 
 
 Open up DevX program and place there resources.assets or sharedassets1.assets
