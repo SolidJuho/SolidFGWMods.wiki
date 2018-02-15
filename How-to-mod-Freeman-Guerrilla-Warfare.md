@@ -15,7 +15,7 @@ Following softwares are not required for .dll modding.
 Most importantly: **LEGIT COPY OF FREEMAN GUERRILLA WARFARE**
 
 ## 2. Create library of files for easier usage.
-This is optional, but extremely highly recommended
+Making local library is optional, but extremely highly recommended
 Start ILSpy and remove any files there can be by default. Like image under.
 ![Clean ILSpy software](https://i.gyazo.com/e91d311eb67a1fe39578d7f7fc077463.png)
 
